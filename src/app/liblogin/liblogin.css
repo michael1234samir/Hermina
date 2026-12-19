@@ -1,0 +1,182 @@
+*{
+    color: #000f2b;
+}
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+input:focus{
+        box-shadow:0em .01em .2em rgba(0,0,0,.7) !important;
+border: none;
+outline: none;
+}
+.container{
+width: 100%;
+display: flex;
+flex-direction: column;
+max-width:90rem;
+min-width:99%;
+height: fit-content;
+align-items: center;
+margin: auto;
+gap: 1em;
+background-color: #fbf9f5;
+justify-content: space-between !important;
+>.first{
+    /* margin-top: 3em; */
+    height: fit-content;
+    min-height: 10em;
+    /* max-height: 12rem; */
+    display: flex;
+    width: 80%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* margin-bottom: 1vw; */
+    >.img{
+        border-radius: 50%;
+        width: 7em;
+        height: 7em;
+        min-height: 5em;
+        max-width: 10em;
+        max-height: 14em;
+        background:url('../../../../All_Screenshots/WhatsApp\ Image\ 2026-12-13\ at\ 6.37.49\ PM.jpeg') no-repeat;
+        background-position: center 30%;
+        background-size: cover;
+    }
+    >.content{
+        height: fit-content;
+    max-height: 12rem;
+    display: flex;
+    gap: .5em;
+    width: 80%;
+    padding: .4em;
+        >h2{
+            font-size: 1.5rem;
+        text-wrap: wrap;
+        text-align: center;
+        margin: 0;
+font-weight: 800;
+width: 100%;
+    }
+    >p{
+width: 100%;
+        text-align: center;
+font-weight: 400;
+        font-size: .59em;
+        color: black;
+        margin: 0;
+    }
+}
+}
+>.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    max-width: 50em;
+    height: auto;
+    margin: auto;
+    padding: 1em 1.3em 1em 1em;
+    min-height: 40%;
+    gap: .5em;
+    border-radius: 1em;
+    flex-direction: column;
+  background-color: #fff;
+  >  .first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 18%; */
+    width: 99%;
+    >.btns{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: .1em;
+        width: 99%;
+        margin-bottom: 1em;
+        text-align: center;
+        border-radius: .6em;
+        /* max-height: 2em; */
+        background-color: #efeeee;
+        /* max-width: 80% !important; */
+        >.btn{
+            /* height: 18%; */
+            width: 55%;
+            padding: 3.5% 1%;
+            /* max-height: 1em; */
+            text-align: center;
+            max-height: 10em !important;
+text-wrap: nowrap;
+background-color: #efeeee;
+border-radius: 1em;
+color: #000f2b;
+font-weight: 800;
+font-size: 70%;
+text-wrap: wrap;
+}
+>.btn.selected{
+    color: #fff !important;
+background-color:#0f2547  !important;
+        }
+    }
+  }
+  >.form-input{
+    gap: .4em;
+    width: 100%;
+    justify-content: start;
+    align-items: start;
+    /* height: 18%; */
+    /* width: 55%; */
+    >label{
+        font-size: .7em;
+        font-weight: 800;
+    }
+    >input{
+        background-color: #fff;
+        font-size: 80%;
+        width: 92%;
+        border: .0px solid #000f2b;
+        box-shadow:0em .001em .1em rgba(0,0,0,.7) ;
+        border-radius: .4em;
+        transition: all .3s ease;
+        /* padding: .87em 1em .87em 2.2em; */
+        padding: 3% 1em 3% 1%;
+        max-height: 2em !important;
+}
+}
+>button{
+    background-color: #000f2b;
+    color: #fff;
+    width: 100%;
+    border-radius: 1em;
+    font-size: .6em;
+         /* width: 55%; */
+/* padding: 1.2em 3em; */
+margin-top: 2.7em;
+text-wrap: nowrap;
+/* background-color: #efeeee; */
+border-radius: 1em;
+color: #fff;
+background-color:#0f2547 ;
+font-weight: 800;
+border: none;
+outline: none;
+box-shadow: 0 .000em .3em .001em rgba(0,0,0,.7);
+font-size: .7em;
+padding: 4% 1%;
+text-align: center;
+text-wrap: nowrap;
+border-radius: 1em;
+font-weight: 800;
+font-size: .7em;
+}
+}
+}
+
+.btn{
+    cursor: pointer;
+}
