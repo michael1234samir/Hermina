@@ -8,8 +8,10 @@
     flex-direction: column;
 }
 input:focus{
-        box-shadow:0em .01em .2em rgba(0,0,0,.7) !important;
-border: none;
+        box-shadow:.1em .1em .1em .2em rgba(0,0,0,.3) !important;
+  box-shadow: 0em 0em .01em .1em rgba(0,0,0,.2) !important;
+
+        border: none;
 outline: none;
 }
 .container{
@@ -37,8 +39,8 @@ justify-content: space-between !important;
     /* margin-bottom: 1vw; */
     >.img{
         border-radius: 50%;
-        width: 7em;
-        height: 7em;
+        width: 7.5em;
+        height: 7.5em;
         min-height: 5em;
         max-width: 10em;
         max-height: 14em;
@@ -76,15 +78,16 @@ font-weight: 400;
     justify-content: center;
     align-items: center;
     width: 80%;
-    max-width: 50em;
+    max-width: 25em;
     height: auto;
     margin: auto;
     padding: 1em 1.3em 1em 1em;
     min-height: 40%;
-    gap: .5em;
+    gap: .6em;
     border-radius: 1em;
     flex-direction: column;
   background-color: #fff;
+  box-shadow: 0 0em .3em .001em rgba(0,0,0,.2) !important;
   >  .first{
     display: flex;
     justify-content: center;
@@ -97,16 +100,21 @@ font-weight: 400;
         align-items: center;
         gap: .1em;
         width: 99%;
+        height: auto;
         margin-bottom: 1em;
         text-align: center;
         border-radius: .6em;
         /* max-height: 2em; */
         background-color: #efeeee;
         /* max-width: 80% !important; */
+        padding: .2em;
+        transition: all .3s ease-out;
+        /* max-height: 10em; */
         >.btn{
             /* height: 18%; */
-            width: 55%;
-            padding: 3.5% 1%;
+            width: 57%;
+        padding: 1.1em;
+
             /* max-height: 1em; */
             text-align: center;
             max-height: 10em !important;
@@ -115,10 +123,12 @@ background-color: #efeeee;
 border-radius: 1em;
 color: #000f2b;
 font-weight: 800;
-font-size: 70%;
+font-size: 66%;
+        transition: all .3s cubic-bezier(0.6, -0.28, 0.735, 0.045);
+
 text-wrap: wrap;
 }
->.btn.selected{
+>.btn.select{
     color: #fff !important;
 background-color:#0f2547  !important;
         }
@@ -132,20 +142,20 @@ background-color:#0f2547  !important;
     /* height: 18%; */
     /* width: 55%; */
     >label{
-        font-size: .7em;
+        font-size: .66em;
         font-weight: 800;
     }
     >input{
         background-color: #fff;
-        font-size: 80%;
+        font-size: 70%;
         width: 92%;
         border: .0px solid #000f2b;
-        box-shadow:0em .001em .1em rgba(0,0,0,.7) ;
-        border-radius: .4em;
+        box-shadow:0em .001em .09em rgba(0,0,0,.7) ;
+        border-radius: .6em;
         transition: all .3s ease;
         /* padding: .87em 1em .87em 2.2em; */
-        padding: 3% 1em 3% 1%;
-        max-height: 2em !important;
+        padding: 1.1em 1.2em 1.1em 1em;
+        max-height: 1.4em !important;
 }
 }
 >button{
@@ -165,18 +175,27 @@ background-color:#0f2547 ;
 font-weight: 800;
 border: none;
 outline: none;
-box-shadow: 0 .000em .3em .001em rgba(0,0,0,.7);
-font-size: .7em;
-padding: 4% 1%;
-text-align: center;
-text-wrap: nowrap;
-border-radius: 1em;
-font-weight: 800;
-font-size: .7em;
+  /* box-shadow: 0 .02em 3em .001em rgba(0,0,0,.2) !important; */
+  box-shadow: 0 0em 1em .001em rgba(0,0,0,.2) !important;
+ font-size: 70%;
+        width: 100%;
+        /* border: .0px solid #000f2b; */
+        /* box-shadow:0em .001em .09em rgba(0,0,0,.7) ; */
+        /* border-radius: .6em; */
+        transition: all .3s ease;
+        /* padding: .87em 1em .87em 2.2em; */
+        padding: 1.1em 1.2em 1.1em 1em;
+        /* max-height: 1.4em !important; */
 }
 }
 }
 
 .btn{
     cursor: pointer;
+}
+button:hover{
+    transform: scale(.99);
+}
+.btn:hover{
+    transform: scale(1.01);
 }
