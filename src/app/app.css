@@ -11,15 +11,22 @@
   justify-content: space-between !important;
   /* padding: 1em; */
 }
+body{
+  /* width: 100; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .footer{
   display: flex;
   width: 100%;
   justify-content: center;
   align-items: center;
   height: 8em;
-  bottom: 1em;
-  max-width: 90em;
   position: sticky;
+  bottom: 0em;
+  z-index: 100000;
+  max-width: 90em;
   >.btns{
     padding: .2em .8em;
     border-radius: 2em !important;
@@ -78,17 +85,14 @@
 
   .img{
     background-image: url('../../assets/_5.png');
-    
   }
   
 }
 >.btn:nth-child(3){
-
   .img{
     background-image: url('../../assets/_6.png');
     
   }
-  
 }
 }
 }

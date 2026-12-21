@@ -9,6 +9,7 @@
 
 <style>
   :host {
+    width: 100em;
     --bright-blue: oklch(51.01% 0.274 263.83);
     --electric-violet: oklch(53.18% 0.28 296.97);
     --french-violet: oklch(47.66% 0.246 305.88);
@@ -184,31 +185,32 @@
   }
 </style>
 <!-- <app-liblogin></app-liblogin> -->
-<app-mainlib />
+<!-- <app-mainlib /> -->
 <!-- <main class="main">
 </main> -->
+<router-outlet></router-outlet>
 <footer class="footer">
   <div class="btns">
-    <div class="btn">
+    <div class="btn" (click)="route(0)">
       <div class="imgframe">
         <div class="img"></div>
       </div>
 
       الرئيسية
       </div>
-      <div class="btn">
+      <div class="btn" (click)="route(1)">
         <div class="imgframe">
           <div class="img"></div>
         </div>
         الأقسام
       </div>
-      <div class="btn">
+      <div class="btn" (click)="route(2)">
         <div class="imgframe">
           <div class="img"></div>
         </div>
         السلة
       </div>
-      <div class="btn">
+      <div class="btn" (click)="route(3)">
         <div class="imgframe">
           <div class="img"></div>
         </div>
