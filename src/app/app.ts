@@ -1,10 +1,11 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { Main } from './main/main';
 import { Liblogin } from './liblogin/liblogin';
+import { Lib } from './lib';
+import { Mainlib } from './mainlib/mainlib';
 
 @Component({
-  imports: [RouterOutlet, Main, Liblogin],
+  imports: [RouterOutlet, Mainlib, Liblogin],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

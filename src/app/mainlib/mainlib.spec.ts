@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { Main } from './main';
+import { Mainlib } from './mainlib';
 
-describe('Main', () => {
-  let component: Main;
-  let fixture: ComponentFixture<Main>;
+describe('Mainlib', () => {
+  let component: Mainlib;
+  let fixture: ComponentFixture<Mainlib>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Main],
+      imports: [Mainlib],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(Main);
+    fixture = TestBed.createComponent(Mainlib);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

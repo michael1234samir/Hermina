@@ -1,6 +1,8 @@
 import { Routes } from '@angular/router';
-import { Main } from './main/main';
+import { Liblogin } from './liblogin/liblogin';
+import { Mainlib } from './mainlib/mainlib';
 
 export const routes: Routes = [
-    {path:'/',component:Main}
+  { path: '/login', component: Liblogin },
+  { path: '/', component: Mainlib },
 ];

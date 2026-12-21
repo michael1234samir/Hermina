@@ -1,62 +1,61 @@
 <div class="container">
-  <div class="first">
-    <div class="img"></div>
-    <div class="content">
-      <h2>أهلاً بك في مكتبة دير الأنبا هيرومينا</h2>
-      <p>سجل دخولك لمتابعة طلباتك والاستفادة من أسعار الجملة والخدمات الكنسية.</p>
-    </div>
-  </div>
-  <div class="form">
+<div class="contain">
     <div class="first">
-      <div class="btns">
-        <div (click)="select1(0)" [class.select]="selected1()==true" class="btn btn1">تسجيل الدخول</div>
-        <div (click)="select1(1)"  [class.select]="selected2()==true" class="btn btn2">- إنشاء حساب جديد</div>
+      <div class="img"></div>
+      <div class="content">
+        <h2>أهلاً بك في مكتبة دير الأنبا هيرومينا</h2>
+        <p>سجل دخولك لمتابعة طلباتك والاستفادة من أسعار الجملة والخدمات الكنسية.</p>
       </div>
     </div>
-    @if (login() == true) {
+    <div class="form">
+      <div class="first">
+        <div class="btns">
+          <div (click)="select1(0)" [class.select]="selected1()==true" class="btn btn1">تسجيل الدخول</div>
+          <div (click)="select1(1)" [class.select]="selected2()==true" class="btn btn2">- إنشاء حساب جديد</div>
+          </div>
+          </div>
+          @if (login() == true) {
       <div class="form-input content">
-        <label for="mail"> رقم الهاتف أو البريد الإلكتروني </label
-        ><input type="tel" placeholder="مثال: 00000000000" />
+        <label for="mail"> رقم الهاتف أو البريد الإلكتروني </label><input type="tel" placeholder="مثال: 00000000000" />
       </div>
       <div class="form-input content">
-        <label for="mail"> كلمة المرور </label
-        ><input type="password" id="password" placeholder="......." />
+        <label for="mail"> كلمة المرور </label><input type="password" id="password" placeholder="......." />
       </div>
       <button type="submit">تسجيل الدخول</button>
-    }
-    @if (login()==false) {
+      }
+      @if (login()==false) {
       <div class="form-input content">
-        <label for="username"> الاسم الكامل </label
-        ><input type="text" placeholder="مثال: مينا سمير" />
+        <label for="username"> الاسم الكامل </label><input type="text" placeholder="مثال: مينا سمير" />
       </div>
       <div class="form-input content">
-        <label for="mail"> 
-        رقم الهاتف / الواتساب *
-            </label
-        ><input type="tel" placeholder="مثال: 012XXXXXXXX" />
+        <label for="mail">
+          رقم الهاتف / الواتساب *
+        </label><input type="tel" placeholder="مثال: 012XXXXXXXX" />
       </div>
-        <div class="form-input content">
-            <label for="mail"> البريد الإلكتروني (اختياري)  </label><input type="mail" placeholder="example@domain.com" />
+      <div class="form-input content">
+        <label for="mail"> البريد الإلكتروني (اختياري) </label><input type="mail" placeholder="example@domain.com" />
         </div>
         <div class="form-input content">
-            <label for="church"> اسم الكنيسة أو الإيبارشية (اختياري - لطلبات الكنائس والجملة)</label><input type="text" placeholder="مثال: كنيسة السيدة العذراء بأسيوط" />
+        <label for="church"> اسم الكنيسة أو الإيبارشية (اختياري - لطلبات الكنائس والجملة)</label><input type="text"
+          placeholder="مثال: كنيسة السيدة العذراء بأسيوط" />
         </div>
       <div class="form-input content">
-        <label for="password"> كلمة المرور </label
-        >
+        <label for="password"> كلمة المرور </label>
         <input type="password" id="password" placeholder="......." />
       </div>
       <div class="form-input content">
-        <label for="password"> تأكيد كلمة المرور * </label
-        >
+        <label for="password"> تأكيد كلمة المرور * </label>
         <input type="password" id="password2" placeholder="تأكيد كلمة المرور" />
       </div>
-      <button type="submit">إنشاء الحساب</button>
-    }
-  </div>
+      <button type="submit">
+      
+        إنشاء الحساب</button>
+      }
+      </div>
+</div>
   <div class="footer">
     <p>
-        لطلبات الكنائس والجملة واتساب:
+        لطلبات الكنائس والجملة عبر واتساب:
     </p>
     <h5>01222258765</h5>
   </div>

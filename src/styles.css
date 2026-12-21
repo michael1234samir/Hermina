@@ -1,4 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
 *{
     direction: rtl;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+body{
+    /* width: 100%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 9px;
 }
