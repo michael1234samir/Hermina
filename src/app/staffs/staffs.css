@@ -368,7 +368,8 @@ margin: 0;
         > .imgframe {
           /* height: fit-content; */
           aspect-ratio: 14/10;
-          max-width: 40em;
+          max-width: none !important;
+          /* max-width: 40em; */
           > .img {
             border-radius: 0.5em;
             border-radius: 1em;
@@ -381,7 +382,7 @@ margin: 0;
         }
         > .content {
           /* width: 100cqw; */
-          max-width: 40em;
+          max-width: none !important;
           /* min-width: 10em; */
           gap: 0.3em;
           padding: 0.2em;
