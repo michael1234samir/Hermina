@@ -6,3 +6,9 @@ interface Product {
 interface staff {
   staffName: string;
 }
+interface staffs {
+  img: string;
+  qua: number;
+  name: string;
+  color: string;
+}

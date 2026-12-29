@@ -13,8 +13,8 @@ import { HtmlParser } from '@angular/compiler';
   templateUrl: './app.html',
 })
 export class App {
-  router = inject(Router);
   protected readonly title = signal('Hermina');
+  router = inject(Router);
   route(number: number) {
     if (number == 0) {
       this.router.navigate(['/']);

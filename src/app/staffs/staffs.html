@@ -1,6 +1,6 @@
 <div class="container">
-    <input type="text">
-    <div class="contain1 contain2">
+    <input type="text" placeholder="ابحث عن كتاب، بخور، ترانيم، أو هدايا...">
+    <div class="contain1">
         <div class="row">
             <h3>
                 أقسام المكتبة
@@ -10,102 +10,78 @@
             </h4>
         </div>
         <div class="cards">
+            @for(staff of staffs();track $index){
+
             <div class="card">
-                <div class="imgframe">
-                    <div class="img"></div>
+                <div class="imgframe" [style.background-color]="'#'+staff.color">
+                    <div class="img" [style.background-image]="'url('+staff.img+')'"></div>
                 </div>
                 <div class="row">
                     <h3>
-                        320 ج.م
+                        {{staff.name}}
                     </h3>
                     <p>
-                        سعر الجملة
+                    {{staff.qua}} منتج
                     </p>
                 </div>
             </div>
-            <div class="card">
-                <div class="imgframe">
-                    <div class="img"></div>
-                </div>
-                <div class="row">
-                    <h3>
-                        320 ج.م
-                    </h3>
-                    <p>
-                        سعر الجملة
-                    </p>
-                </div>
-            </div>
+        }
         </div>
     </div>
     <div class="contain2">
         <div class="row">
             <h3>
-                المنتجات المميزة والأكثر مبيعاً
-            </h3>
-            <h4>
-                عرض الكل
+منتجات مختارة
+</h3>
+<h4>
+                الكل
             </h4>
         </div>
         <div class="cards">
-            <div class="card">
-                <div class="imgframe">
-                    <div class="img"></div>
-                </div>
-                <div class="content">
-                    <h3>
-                        شورية نحاس مطعم بالفضة مقاس وسط
-                    </h3>
-                    <div class="row">
-                        <h3>
-                            320 ج.م
-                        </h3>
-                        <p>
-                            سعر الجملة
-                        </p>
-                    </div>
-                </div>
-                <div class="btn">
-                    أضف إلى السلة
-                </div>
+        <div class="card">
+            <div class="imgframe">
+                <div class="img"></div>
             </div>
-            <div class="card">
-                <div class="imgframe">
-
-                    <div class="img"></div>
-                </div>
-                <div class="content">
-                    <h3>
-                        شورية نحاس مطعم بالفضة مقاس وسط
-                    </h3>
-                    <div class="row">
-                        <h3>
-                            320 ج.م
-                        </h3>
-                        <p>
-                            سعر الجملة
-                        </p>
-                    </div>
-                </div>
-                <div class="btn">
-                    أضف إلى السلة
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="contain3">
-        <div class="row">
             <div class="content">
-                <h3>
-                    طلبات الجملة والكنائس
-                </h3>
+                <div class="row">
+                    <h3>
+                        الكتاب المقدس - طبعة دار الكتاب المقدس
+                        </h3>
+                    <h4>
+                        185 ج.م
+                    </h4>
+                    </div>
                 <p>
-                    تواصل معنا مباشرة عبر واتساب لتجهيز طلبات مدارس الأحد والمكتبات الكنسية.
-                </p>
-            </div>
+                    طبعة فاخرة بغلاف جلدي متين وخط واضح ومريح للقراءة اليومية والدراسة الكنسية
+                    </p>
+                    </div>
             <div class="btn">
-                01222258765
+                أضف إلى السلة
             </div>
+            </div>
+            <div class="card">
+                <div class="imgframe">
+                <div class="img"></div>
+                </div>
+                <div class="content">
+                    <div class="row">
+
+                        <h3>
+                            الكتاب المقدس - طبعة دار الكتاب المقدس
+                            </h3>
+                        <h4>
+                            185 ج.م
+                        </h4>
+                        </div>
+                        <p>
+                        طبعة فاخرة بغلاف جلدي متين وخط واضح ومريح للقراءة اليومية والدراسة الكنسية
+                        </p>
+                        </div>
+                        <div class="btn">
+                            أضف إلى السلة
+                        </div>
+                        </div>
         </div>
     </div>
+    
 </div>
